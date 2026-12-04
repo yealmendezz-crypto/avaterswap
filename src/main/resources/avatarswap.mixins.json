@@ -1,0 +1,7 @@
+{
+  "required": true,
+  "package": "com.avatarswap.mixin",
+  "compatibilityLevel": "JAVA_25",
+  "client": ["AbstractClientPlayerMixin", "ItemModelResolverMixin"],
+  "injectors": { "defaultRequire": 1 }
+}
